@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - FurrFinder</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ECECEC;
+            color: #18255D;
+            margin: 0;
+            padding: 0;
+        }
+        .services-header {
+            background-color: #18255D;
+            color: #ECECEC;
+            text-align: center;
+            padding: 50px 20px;
+            font-size: 36px;
+            font-weight: bold;
+        }
+        .services-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            padding: 50px;
+        }
+        .service-box {
+            background: #ffffff;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            width: 300px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s;
+        }
+        .service-box:hover {
+            transform: scale(1.05);
+        }
+        .service-box i {
+            font-size: 50px;
+            color: #18255D;
+            margin-bottom: 20px;
+        }
+        .service-box h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: rgb(125, 8, 8);
+            font-weight: bold;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+        }
+        .service-box p {
+            font-size: 16px;
+            color: #555;
+            text-align: center;
+            margin: 0 auto;
+            width: 90%;
+        }
+    </style>
+</head>
+<body>
+    <div class="services-header">Our Rescue Services</div>
+    <div class="services-container">
+        <div class="service-box">
+            <i class="fa-solid fa-heart"></i>
+            <h3>Animal Rescue</h3>
+            <p>Providing immediate help to injured and distressed animals.</p>
+        </div>
+        <div class="service-box">
+            <i class="fa-solid fa-stethoscope"></i>
+            <h3>Medical Aid</h3>
+            <p>Offering medical treatment and vaccinations for rescued animals.</p>
+        </div>
+        <div class="service-box">
+            <i class="fa-solid fa-home"></i>
+            <h3>Adoption Services</h3>
+            <p>Helping rescued animals find loving forever homes.</p>
+        </div>
+        <div class="service-box">
+            <i class="fa-solid fa-bone"></i>
+            <h3>Food & Shelter</h3>
+            <p>Providing safe shelter and nutritious food for rescued strays.</p>
+        </div>
+        <div class="service-box">
+            <i class="fa-solid fa-hands-helping"></i>
+            <h3>Volunteer Programs</h3>
+            <p>Encouraging people to join and support our rescue efforts.</p>
+        </div>
+    </div>
+</body>
+</html>

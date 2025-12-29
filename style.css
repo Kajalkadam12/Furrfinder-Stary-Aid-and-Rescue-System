@@ -1,0 +1,281 @@
+*{
+    margin:0;
+    padding: 0;
+    font-family: Bevan;
+    border: border-box;
+    color: #ECECEC;
+    
+}
+html,body{
+    width: 100%;
+    height: 100%;
+    
+}
+header{
+    background-color:#18255D;
+    height: 50rem;
+}
+.navbar{
+    
+   width: 100%;
+   height: auto;
+  
+}
+.nav-option{
+    width: 10px;
+    font-size: 20px;
+    /* font-weight: 100px; */
+    margin-left: 75rem;
+    padding-top: 3.5rem;
+    display: flex;
+    /* justify-content:baseline; */
+    justify-content: space-evenly;
+    gap: 20px;
+ 
+    
+       
+}
+select{
+
+    font-size: 40px;
+    background-color: #18255D;
+    font-weight: 120px;
+    border: none;
+
+}
+
+
+.logo{
+    height:50px;
+    width: 50px;
+    background-size: cover; 
+    /* align-content:center ; */
+   }
+.pic{
+    height: 500px;
+    background-size: cover;
+    width: 500px;
+    margin-top: 40px;
+    margin-left: 30px;
+
+}
+.proj-name{
+    font-size: 6rem;
+    font-weight: 5rem;
+    margin-left: 35rem;
+   
+    
+}
+.submit-button{
+    margin-left: 80rem;
+    size: 48rem;
+    transform: scale(2.5);
+    border-radius: 8px;
+
+}
+/* 2nd block */
+
+.second{
+    height:250px;
+    background-color:#ECECEC;
+    display:flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+motive{
+    color: #18255D;
+    width:40%;
+  
+    font-size: 60px;
+
+}
+p{
+    color: #18255D;
+    font-size: 30px;
+
+    width: 60%;
+}
+
+/* 3rd block */
+
+.third{
+    background-color:#18255D;
+    display:flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    height: 270px;
+    
+}
+
+q{
+    color: #ECECEC;
+    font-size: 50px;
+    display:flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+.quote{
+    width: 70%;
+    display:flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+p1{
+    color: #ECECEC;
+    font-size: 30px;
+    margin-left: 20px;
+    display:flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+.image{
+    width:40%;
+    background-color: #18255D;
+    background-size: cover;
+    height: 250px;
+    
+}
+
+/* fourth block */
+
+.fourth{
+    height: 350px;
+    background-color:#ECECEC;
+    display: flex;
+    justify-content:space-evenly;
+    text-align: center;
+    align-items:center;
+    color: #18255D;
+    
+
+    
+    
+}
+.logo11{
+    font-size: 70px;
+    /* margin-top: 15px; */
+    /* gap:10px; */
+    color: #18255D;
+}
+title1{
+    font-size: 35px;
+    /* gap:10px; */
+    /* margin-top: 20px; */
+    color: #18255D;
+    
+
+}
+para2{
+    font-size: 20px;
+    /* gap:10px; */
+    color: #18255D;
+}
+.one{
+    width: 33%;
+    color: #18255D;
+}
+.two{
+    width: 33%;
+    color: #18255D;
+}
+.three{
+        width: 33%;
+        color: #18255D;
+    }
+.fifth{
+    height: 100px;
+    background-color: #18255D;
+    display: flex;
+    size: 10px;
+    font-size: 30px;
+    align-items: center;
+    gap: 30px;
+    padding-left: 83rem;
+    
+
+    }   
+    .second{
+        height:250px;
+        background-color:#ECECEC;
+        display:flex;
+        justify-content: center;
+        text-align: center;
+        align-items: center;
+    }
+    motive{
+        color: #18255D;
+        width:40%;
+      
+        font-size: 60px;
+    
+    }
+    p{
+        color: #18255D;
+        font-size: 30px;
+    
+        width: 60%;
+    }
+
+
+    .fourth{
+        height: 350px;
+        background-color:#ECECEC;
+        display: flex;
+        justify-content:space-evenly;
+        text-align: center;
+        align-items:center;
+        color: #18255D;
+        
+    
+        
+        
+    }
+    .logo11{
+        font-size: 70px;
+        /* margin-top: 15px; */
+        /* gap:10px; */
+        color: #18255D;
+    }
+    title1{
+        font-size: 35px;
+        /* gap:10px; */
+        /* margin-top: 20px; */
+        color: #18255D;
+        
+    
+    }
+    para2{
+        font-size: 20px;
+        /* gap:10px; */
+        color: #18255D;
+    }
+    .one{
+        width: 33%;
+        color: #18255D;
+    }
+    .two{
+        width: 33%;
+        color: #18255D;
+    }
+    .three{
+            width: 33%;
+            color: #18255D;
+        }
+    .fifth{
+        height: 100px;
+        background-color: #18255D;
+        display: flex;
+        size: 10px;
+        font-size: 30px;
+        align-items: center;
+        gap: 30px;
+        padding-left: 83rem;
+        
+    
+        }   
+    

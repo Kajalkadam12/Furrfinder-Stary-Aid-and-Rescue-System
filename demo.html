@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rescue Strays</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="demo.css">
+    <link rel="form" href="form.html">
+</head>
+<body>
+    <form action="form.php">
+        <header>
+            <div class="navbar">
+                <div class="nav-option">
+                    <h1>Home</h1>
+                    <select style="background-color:#18255D ;">
+                        <option>About Us</option>
+                        <option class="ops" style="font-size: 20px;">Contact</option>
+                        <option class="ops" style="font-size: 20px;">Help</option>
+                        <option class="ops" style="font-size: 20px;">Admin</option>
+                    </select>
+                </div>  
+                <br>
+                <div class="pic" style="background-image: url('animalpic.png');" >
+                    <div class="proj-name">Furfinder :StrayAid and Rescue</div>
+                    <input type="submit" class="submit-button " value="Stray need help" name="Stray need help" style="background-color: yellow; color: black;">
+                </div>
+            </div>
+        </header>
+
+        <div class="second">
+            <motive>Our Motive</motive>
+            <p>To reduce stray animal suffering from injuries and pain. Promoting animal welfare, kindness, empathy towards all living beings, and environmental balance. Providing care, shelter, and medical assistance to animals in distress. </p>
+        </div>
+
+        <div class="third">
+            <div class="quote">
+                <q> Small Acts, Big Impact <br> Join us in creating a sanctuary of hope..</q>
+            </div>
+            <div class="image" style="background-image: url('logo.png');"></div>
+        </div>
+
+        <div class="fourth">
+            <!-- <div class="one">
+                <div class="logo11">
+                    <i class="fa-solid fa-paw" style="color:#18255D ;"></i>
+                </div>
+                <title1><br><br>Pawsitive Impact...</title1>
+                <para2><br><br>Pet oral care and hygiene<br>Our impact is to save injured animals and provide necessary medication.</para2>
+            </div>
+
+            <div class="two">
+                <div class="logo11"><i class="fa-solid fa-notes-medical" style="color:#18255D ;"></i></div>
+                <title1><br><br> Exams & Vaccination</title1>
+                <para2><br><br>Proper care and examination.</para2>
+            </div>
+
+            <div class="three">
+                <div class="logo11"> <i class="fa-solid fa-fire" style="color:#18255D ;"></i></div>
+                <title1><br><br>Connect with nature</title1>
+                <para2><br><br>Being a helping hand...</para2>
+            </div> -->
+            <section class="Services">
+                <div class="container text-center py-5">
+                  
+                  <div class="row">
+                     <!-- First Col -->
+                    <div class="col-md-4">
+                     <div class="card">
+                        <div class="card-body">
+                          <i class="fa-solid fa-paw"></i>
+                          <h2>Pawsitive Impact</h2>
+                          <p>Pet oral care and hygenic<br>Our impact is to save injured animal and how needes medication.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- End Of First Col -->
+                      <!-- Second Col -->
+                    <div class="col-md-4">
+                      <div class="card">  
+                        <div class="card-body">
+                          <i class="fa-solid fa-notes-medical"></i>
+                          <h2> Exams & Vaccination</h2>
+                          <p>Proper care and examination </p>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- End Of Second Col -->
+                     <!-- 3rd Col -->
+                    <div class="col-md-4">
+                      <div class="card">
+                        <div class="card-body">
+                          <i class="fa-solid fa-fire"></i>
+                          <h2>Connect with nature</h2>
+                          <p> Being helping hand...</p>
+                        </div>
+                      </div>
+                    </div> 
+                    <!-- End Of 3rd Col -->
+                  </div>
+        
+                </div>
+        
+              </section>
+          <!-- end Services Section -->
+        </div>
+
+        <div class="fifth">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-solid fa-envelope"></i>
+        </div>
+    </form>
+
+    <script>
+        document.querySelector("select").addEventListener("change", function() {
+            const selected = this.value;
+            if (selected === "Contact") {
+                window.location.href = "contact.html";
+            } else if (selected === "Help") {
+                window.location.href = "help.html";
+            } else if (selected === "Admin") {
+                window.location.href = "admin.html";
+            }
+        });
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>
